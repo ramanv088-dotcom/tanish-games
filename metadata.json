@@ -1,0 +1,6 @@
+{
+  "name": "Tanish Games",
+  "description": "A professional dark-themed gaming platform featuring instant-play HTML5 browser games with seamless iframe playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
